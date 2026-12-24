@@ -1,0 +1,339 @@
+{
+ "config": "{\"version\": \"5.43\", \"themeCollection\": {}, \"activeSectionIndex\": 0, \"settings\": {}}",
+ "layoutOptimization": 0,
+ "sections": [
+  {
+   "name": "s0",
+   "displayName": "Summary",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720,
+   "config": "{}",
+   "filters": "[]",
+   "ordinal": 0,
+   "visualContainers": [
+    {
+     "x": 10,
+     "y": 5,
+     "z": 1,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 5, \"z\": 1, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.address_state\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"address_state\"}, \"Name\": \"financial_loan.address_state\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 230,
+     "y": 5,
+     "z": 2,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 230, \"y\": 5, \"z\": 2, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.grade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"grade\"}, \"Name\": \"financial_loan.grade\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 450,
+     "y": 5,
+     "z": 3,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 450, \"y\": 5, \"z\": 3, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.purpose\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"purpose\"}, \"Name\": \"financial_loan.purpose\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 80,
+     "z": 4,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 80, \"z\": 4, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MTD Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Applications\"}, \"Name\": \"financial_loan.MTD Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 185,
+     "z": 5,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 185, \"z\": 5, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 290,
+     "z": 6,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 290, \"z\": 6, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MoM Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MoM Applications\"}, \"Name\": \"financial_loan.MoM Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 264,
+     "y": 80,
+     "z": 7,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 264, \"y\": 80, \"z\": 7, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MTD Funded Amount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Funded Amount\"}, \"Name\": \"financial_loan.MTD Funded Amount\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 264,
+     "y": 185,
+     "z": 8,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 264, \"y\": 185, \"z\": 8, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.Funded Amount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Funded Amount\"}, \"Name\": \"financial_loan.Funded Amount\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 264,
+     "y": 290,
+     "z": 9,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 264, \"y\": 290, \"z\": 9, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MoM Funded Amount\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MoM Funded Amount\"}, \"Name\": \"financial_loan.MoM Funded Amount\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 518,
+     "y": 80,
+     "z": 10,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v10\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 518, \"y\": 80, \"z\": 10, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MTD Amount Received\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Amount Received\"}, \"Name\": \"financial_loan.MTD Amount Received\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 518,
+     "y": 185,
+     "z": 11,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v11\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 518, \"y\": 185, \"z\": 11, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.Amount Received\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Amount Received\"}, \"Name\": \"financial_loan.Amount Received\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 518,
+     "y": 290,
+     "z": 12,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v12\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 518, \"y\": 290, \"z\": 12, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MoM Amount Received\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MoM Amount Received\"}, \"Name\": \"financial_loan.MoM Amount Received\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 772,
+     "y": 80,
+     "z": 13,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v13\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772, \"y\": 80, \"z\": 13, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MTD Avg Interest Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Avg Interest Rate\"}, \"Name\": \"financial_loan.MTD Avg Interest Rate\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 772,
+     "y": 185,
+     "z": 14,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v14\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772, \"y\": 185, \"z\": 14, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.Avg Interest Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Interest Rate\"}, \"Name\": \"financial_loan.Avg Interest Rate\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 772,
+     "y": 290,
+     "z": 15,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v15\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 772, \"y\": 290, \"z\": 15, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MoM Avg Interest Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MoM Avg Interest Rate\"}, \"Name\": \"financial_loan.MoM Avg Interest Rate\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 1026,
+     "y": 80,
+     "z": 16,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v16\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1026, \"y\": 80, \"z\": 16, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MTD Avg DTI\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Avg DTI\"}, \"Name\": \"financial_loan.MTD Avg DTI\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 1026,
+     "y": 185,
+     "z": 17,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v17\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1026, \"y\": 185, \"z\": 17, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.Avg DTI\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg DTI\"}, \"Name\": \"financial_loan.Avg DTI\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 1026,
+     "y": 290,
+     "z": 18,
+     "width": 244,
+     "height": 100,
+     "config": "{\"name\": \"v18\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1026, \"y\": 290, \"z\": 18, \"width\": 244, \"height\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.MoM Avg DTI\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MoM Avg DTI\"}, \"Name\": \"financial_loan.MoM Avg DTI\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 405,
+     "z": 19,
+     "width": 420,
+     "height": 305,
+     "config": "{\"name\": \"v19\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 405, \"z\": 19, \"width\": 420, \"height\": 305}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"financial_loan.Loan Category\"}], \"Y\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Loan Category\"}, \"Name\": \"financial_loan.Loan Category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 440,
+     "y": 405,
+     "z": 20,
+     "width": 830,
+     "height": 305,
+     "config": "{\"name\": \"v20\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 440, \"y\": 405, \"z\": 20, \"width\": 830, \"height\": 305}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.loan_status\"}, {\"queryRef\": \"financial_loan.Applications\"}, {\"queryRef\": \"financial_loan.Funded Amount\"}, {\"queryRef\": \"financial_loan.Amount Received\"}, {\"queryRef\": \"financial_loan.MTD Funded Amount\"}, {\"queryRef\": \"financial_loan.MTD Amount Received\"}, {\"queryRef\": \"financial_loan.Avg Interest Rate\"}, {\"queryRef\": \"financial_loan.Avg DTI\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"loan_status\"}, \"Name\": \"financial_loan.loan_status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Funded Amount\"}, \"Name\": \"financial_loan.Funded Amount\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Amount Received\"}, \"Name\": \"financial_loan.Amount Received\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Funded Amount\"}, \"Name\": \"financial_loan.MTD Funded Amount\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"MTD Amount Received\"}, \"Name\": \"financial_loan.MTD Amount Received\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Interest Rate\"}, \"Name\": \"financial_loan.Avg Interest Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg DTI\"}, \"Name\": \"financial_loan.Avg DTI\"}]}}}",
+     "filters": "[]"
+    }
+   ]
+  },
+  {
+   "name": "s1",
+   "displayName": "Overview",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720,
+   "config": "{}",
+   "filters": "[]",
+   "ordinal": 1,
+   "visualContainers": [
+    {
+     "x": 10,
+     "y": 5,
+     "z": 21,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v21\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 5, \"z\": 21, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.address_state\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"address_state\"}, \"Name\": \"financial_loan.address_state\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 230,
+     "y": 5,
+     "z": 22,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v22\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 230, \"y\": 5, \"z\": 22, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.grade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"grade\"}, \"Name\": \"financial_loan.grade\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 450,
+     "y": 5,
+     "z": 23,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v23\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 450, \"y\": 5, \"z\": 23, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.purpose\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"purpose\"}, \"Name\": \"financial_loan.purpose\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 80,
+     "z": 24,
+     "width": 620,
+     "height": 310,
+     "config": "{\"name\": \"v24\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 80, \"z\": 24, \"width\": 620, \"height\": 310}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date Table.Month\"}], \"Y\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Date Table\", \"Type\": 0}, {\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Month\"}, \"Name\": \"Date Table.Month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 640,
+     "y": 80,
+     "z": 25,
+     "width": 630,
+     "height": 310,
+     "config": "{\"name\": \"v25\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 80, \"z\": 25, \"width\": 630, \"height\": 310}}], \"singleVisual\": {\"visualType\": \"filledMap\", \"projections\": {\"Category\": [{\"queryRef\": \"financial_loan.address_state\"}], \"Tooltips\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"address_state\"}, \"Name\": \"financial_loan.address_state\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 400,
+     "z": 26,
+     "width": 300,
+     "height": 310,
+     "config": "{\"name\": \"v26\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 400, \"z\": 26, \"width\": 300, \"height\": 310}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"financial_loan.term\"}], \"Y\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"term\"}, \"Name\": \"financial_loan.term\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 320,
+     "y": 400,
+     "z": 27,
+     "width": 310,
+     "height": 310,
+     "config": "{\"name\": \"v27\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 320, \"y\": 400, \"z\": 27, \"width\": 310, \"height\": 310}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"financial_loan.emp_length\"}], \"Y\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"emp_length\"}, \"Name\": \"financial_loan.emp_length\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 640,
+     "y": 400,
+     "z": 28,
+     "width": 310,
+     "height": 310,
+     "config": "{\"name\": \"v28\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 400, \"z\": 28, \"width\": 310, \"height\": 310}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"financial_loan.purpose\"}], \"Y\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"purpose\"}, \"Name\": \"financial_loan.purpose\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 960,
+     "y": 400,
+     "z": 29,
+     "width": 310,
+     "height": 310,
+     "config": "{\"name\": \"v29\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 400, \"z\": 29, \"width\": 310, \"height\": 310}}], \"singleVisual\": {\"visualType\": \"treemap\", \"projections\": {\"Group\": [{\"queryRef\": \"financial_loan.home_ownership\"}], \"Values\": [{\"queryRef\": \"financial_loan.Applications\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"home_ownership\"}, \"Name\": \"financial_loan.home_ownership\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Applications\"}, \"Name\": \"financial_loan.Applications\"}]}}}",
+     "filters": "[]"
+    }
+   ]
+  },
+  {
+   "name": "s2",
+   "displayName": "Details",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720,
+   "config": "{}",
+   "filters": "[]",
+   "ordinal": 2,
+   "visualContainers": [
+    {
+     "x": 10,
+     "y": 5,
+     "z": 30,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v30\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 5, \"z\": 30, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.address_state\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"address_state\"}, \"Name\": \"financial_loan.address_state\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 230,
+     "y": 5,
+     "z": 31,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v31\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 230, \"y\": 5, \"z\": 31, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.grade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"grade\"}, \"Name\": \"financial_loan.grade\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 450,
+     "y": 5,
+     "z": 32,
+     "width": 210,
+     "height": 65,
+     "config": "{\"name\": \"v32\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 450, \"y\": 5, \"z\": 32, \"width\": 210, \"height\": 65}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.purpose\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"purpose\"}, \"Name\": \"financial_loan.purpose\"}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 10,
+     "y": 80,
+     "z": 33,
+     "width": 1260,
+     "height": 630,
+     "config": "{\"name\": \"v33\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 80, \"z\": 33, \"width\": 1260, \"height\": 630}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"financial_loan.id\"}, {\"queryRef\": \"financial_loan.purpose\"}, {\"queryRef\": \"financial_loan.home_ownership\"}, {\"queryRef\": \"financial_loan.grade\"}, {\"queryRef\": \"financial_loan.sub_grade\"}, {\"queryRef\": \"financial_loan.issue_date\"}, {\"queryRef\": \"financial_loan.Funded Amount\"}, {\"queryRef\": \"financial_loan.Avg Interest Rate\"}, {\"queryRef\": \"financial_loan.installment\"}, {\"queryRef\": \"financial_loan.Amount Received\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"financial_loan\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"id\"}, \"Name\": \"financial_loan.id\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"purpose\"}, \"Name\": \"financial_loan.purpose\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"home_ownership\"}, \"Name\": \"financial_loan.home_ownership\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"grade\"}, \"Name\": \"financial_loan.grade\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"sub_grade\"}, \"Name\": \"financial_loan.sub_grade\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"issue_date\"}, \"Name\": \"financial_loan.issue_date\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Funded Amount\"}, \"Name\": \"financial_loan.Funded Amount\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Interest Rate\"}, \"Name\": \"financial_loan.Avg Interest Rate\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"installment\"}, \"Name\": \"financial_loan.installment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Amount Received\"}, \"Name\": \"financial_loan.Amount Received\"}]}}}",
+     "filters": "[]"
+    }
+   ]
+  }
+ ]
+}
